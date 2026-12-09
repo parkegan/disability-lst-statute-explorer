@@ -2,9 +2,7 @@
 
 Interactive map and statute reader for state laws that explicitly address patients with disabilities in life-sustaining treatment (LST) decision-making for incapacitated adults. Covers the 50 US states and Washington, DC.
 
-Companion to the authors' brief report on state-level statutory disability protections in LST decisions (citation to be added on publication).
-
-## What it shows
+## Explorer Detail
 
 - **Map views**: Any Disability Provision; Clinician Restrictions; Decision-Maker Restrictions; Capacity Determination
 - **Jurisdiction detail**: statute citation, relevant text, full statute text, investigator code, code category, whether the statute bars an LST decision based on disability, and enactment/amendment history

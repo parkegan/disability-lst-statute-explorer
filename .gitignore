@@ -1,0 +1,7 @@
+# Codebook workbook stays local; CSV export is tracked
+data-raw/*.xlsx
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+rsconnect/

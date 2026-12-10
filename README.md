@@ -13,21 +13,9 @@ The map has four views:
 - Decision-Maker Restrictions
 - Capacity Determination
 
-Click a jurisdiction to read each coded statute: citation, the excerpt containing the disability provision, the full statute text, the investigator code summary, code category, whether the statute bars an LST decision based on disability, and enactment and amendment history. In a category view, statutes in that category are shown first and the jurisdiction's other coded statutes are collapsed below them.
+Click a jurisdiction to read each coded statute: citation, the excerpt containing the disability provision, the full statute text, the investigator code summary, code category, whether the statute bars an LST decision based on disability, and enactment and amendment history.
 
 Code category definitions are in the sidebar. A statute coded in two categories (Oklahoma § 63-3080.5) is tagged with both.
-
-## Files
-
-| Path | Contents |
-|---|---|
-| `statute_explorer_disability.html` | The explorer (self-contained; data embedded) |
-| `data/disability_statutes.csv` | Coded statutes, one row per statute × code category (33 rows; 32 statutes; 26 jurisdictions) |
-| `build/build_explorer.R` | Builds the HTML from the CSV and `build/explorer_template.html` |
-| `build/us_map.json` | SVG paths for the state map and the DC tile |
-| `data-raw/export_codebook.R` | Exports the CSV from the team codebook workbook (workbook not tracked) |
-
-Rebuild after editing the CSV or template: `Rscript build/build_explorer.R` from the repo root (needs R with `dplyr` and `jsonlite`).
 
 ## Sources and limitations
 
